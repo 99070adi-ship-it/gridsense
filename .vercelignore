@@ -1,0 +1,9 @@
+.pglite
+.env*
+node_modules
+.next
+test-results
+playwright-report
+.playwright-mcp
+tests
+e2e

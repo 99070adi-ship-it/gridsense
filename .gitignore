@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local database
+/.pglite/
+!.env.example
+/.playwright-mcp/
+/test-results/
+/playwright-report/

@@ -1,0 +1,8 @@
+drizzle/
+pnpm-lock.yaml
+.next/
+next-env.d.ts
+ARCHITECTURE.md
+test-results/
+playwright-report/
+.vercel/
